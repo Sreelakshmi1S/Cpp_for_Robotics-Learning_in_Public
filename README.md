@@ -3,10 +3,6 @@
 Learning C++ with a robotics lens, following [learncpp.com](https://www.learncpp.com/) chapter by chapter.
 Every concept gets a small exercise, and every few chapters gets a mini-project that applies it to something robotics-relevant (not just textbook examples).
 
-I come from a MATLAB/Python robotics background (ROS2, motion planning, Isaac Lab)
-and I'm building solid C++ fundamentals since it's the language most robotics stacks
-(ROS2 core, real-time control, embedded) actually run on.
-
 ## Progress
 
 | # | Topic (learncpp chapters) | Status | Mini-project |
